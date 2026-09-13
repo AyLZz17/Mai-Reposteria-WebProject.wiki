@@ -39,5 +39,3 @@ Los mockups ya quedaron validados por el equipo y los stakeholders, por lo que e
 Digitalizar la gestión de pedidos, catálogo, pagos y reseñas para mejorar la operación del negocio y ofrecer una experiencia más profesional a los clientes.
 
 
-## Clone this wiki locally
-- https://github.com/AyLZz17/Mai-Reposteria-WebProject.wiki.git
