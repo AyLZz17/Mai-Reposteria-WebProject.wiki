@@ -3,8 +3,7 @@
 ## Diagrama de clases
 El diagrama de clases refleja la estructura del sistema orientada a microservicios y describe las entidades principales del dominio.
 
-
-[Diagrama Clases:](../Documentacion/diagrama_clases.svg)
+[Diagrama Clases](../Documentacion/diagrama_clases.svg)
 
 ## Diagrama ER
 El diagrama ER representa la organización de datos de la aplicación, incluyendo clientes, productos, pedidos, pagos y reseñas.
