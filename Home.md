@@ -28,15 +28,41 @@ Los mockups ya quedaron validados por el equipo y los stakeholders, por lo que e
 
 - [Ver mockups](Mockups)
 
-
 ## Herramientas que se utilizarán
 - [Herramientas](Herramientas)
 
-## Documentación base
-- [Avance 1 del proyecto](../Documentación/avance1_proyecto_reposteria.md)
-- [Tecnologías del proyecto](../Documentación/Tecnologias_para_proyecto.md)
+## Actas de reunión
+- ACTA 1: 
+[Acta_01_Que_buscaba_la_cliente.pdf](https://github.com/user-attachments/files/32216160/Acta_01_Que_buscaba_la_cliente.pdf)
+
+- ACTA 2
+[Acta_02_Diseno_mockup.pdf](https://github.com/user-attachments/files/32216159/Acta_02_Diseno_mockup.pdf)
+
+- ACTA 3
+[Acta_03_Herramientas_y_tecnologias.pdf](https://github.com/user-attachments/files/32216165/Acta_03_Herramientas_y_tecnologias.pdf)
+
+- ACTA 4
+[Acta_04_Base_de_datos_hibrida.pdf](https://github.com/user-attachments/files/32216167/Acta_04_Base_de_datos_hibrida.pdf)
+
+- ACTA 5
+[Acta_05_Documentacion_diagramas_y_artefactos.pdf](https://github.com/user-attachments/files/32216170/Acta_05_Documentacion_diagramas_y_artefactos.pdf)
 
 ## Actas de reunión
+- ACTA 1:
+[Acta_01_Que_buscaba_la_cliente.pdf](https://github.com/user-attachments/files/32216160/Acta_01_Que_buscaba_la_cliente.pdf)
+
+- ACTA 2
+[Acta_02_Diseno_mockup.pdf](https://github.com/user-attachments/files/32216159/Acta_02_Diseno_mockup.pdf)
+
+- ACTA 3
+[Acta_03_Herramientas_y_tecnologias.pdf](https://github.com/user-attachments/files/32216165/Acta_03_Herramientas_y_tecnologias.pdf)
+
+- ACTA 4
+[Acta_04_Base_de_datos_hibrida.pdf](https://github.com/user-attachments/files/32216167/Acta_04_Base_de_datos_hibrida.pdf)
+
+- ACTA 5
+[Acta_05_Documentacion_diagramas_y_artefactos.pdf](https://github.com/user-attachments/files/32216170/Acta_05_Documentacion_diagramas_y_artefactos.pdf)
+
 - [Acta 1 - Qué buscaba la cliente](../../Actas%20Reunion/Acta_01_Que_buscaba_la_cliente.docx)
 - [Acta 2 - Diseño del mockup](../../Actas%20Reunion/Acta_02_Diseno_mockup.docx)
 - [Acta 3 - Herramientas y tecnologías](../../Actas%20Reunion/Acta_03_Herramientas_y_tecnologias.docx)
