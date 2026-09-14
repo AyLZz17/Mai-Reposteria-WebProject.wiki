@@ -33,12 +33,19 @@ Los mockups ya quedaron validados por el equipo y los stakeholders, por lo que e
 
 ## Actas de reunión
 - ACTA 1: 
-[Acta_01_Que_buscaba_la_cliente.docx](https://github.com/user-attachments/files/32158784/Acta_01_Que_buscaba_la_cliente.docx)
+[Acta_01_Que_buscaba_la_cliente.pdf](https://github.com/user-attachments/files/32216160/Acta_01_Que_buscaba_la_cliente.pdf)
 
-- [Acta 2 - Diseño del mockup](../../Actas%20Reunion/Acta_02_Diseno_mockup.docx)
-- [Acta 3 - Herramientas y tecnologías](../../Actas%20Reunion/Acta_03_Herramientas_y_tecnologias.docx)
-- [Acta 4 - Base de datos híbrida](../../Actas%20Reunion/Acta_04_Base_de_datos_hibrida.docx)
-- [Acta 5 - Documentación de diagramas y artefactos](../../Actas%20Reunion/Acta_05_Documentacion_diagramas_y_artefactos.docx)
+- ACTA 2
+[Acta_02_Diseno_mockup.pdf](https://github.com/user-attachments/files/32216159/Acta_02_Diseno_mockup.pdf)
+
+- ACTA 3
+[Acta_03_Herramientas_y_tecnologias.pdf](https://github.com/user-attachments/files/32216165/Acta_03_Herramientas_y_tecnologias.pdf)
+
+- ACTA 4
+[Acta_04_Base_de_datos_hibrida.pdf](https://github.com/user-attachments/files/32216167/Acta_04_Base_de_datos_hibrida.pdf)
+
+- ACTA 5
+[Acta_05_Documentacion_diagramas_y_artefactos.pdf](https://github.com/user-attachments/files/32216170/Acta_05_Documentacion_diagramas_y_artefactos.pdf)
 
 ## Objetivo del proyecto
 Digitalizar la gestión de pedidos, catálogo, pagos y reseñas para mejorar la operación del negocio y ofrecer una experiencia más profesional a los clientes.
