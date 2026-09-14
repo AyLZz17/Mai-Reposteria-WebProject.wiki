@@ -10,7 +10,7 @@ La aplicación permitirá mostrar el menú, gestionar pedidos personalizados, fa
 | Nombre | Código | Rol principal |
 | --- | --- | --- |
 | Laura Ramirez | 222024202006 | Documentación, coordinación del proyecto y desarrollo frontend |
-| Juan Valencia | 0000000000 | Análisis base de datos y soporte en desarrollo backend |
+| Juan Valencia | 2220242041 | Análisis base de datos y soporte en desarrollo backend |
 | Daniel Ayala | 2220251089 | Arquitectura, documentación técnica y desarrollo backend |
 
 ## Listado HU
