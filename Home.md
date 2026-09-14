@@ -24,8 +24,7 @@ La aplicación permitirá mostrar el menú, gestionar pedidos personalizados, fa
 - [User flow administradora](Diagramas)
 
 ## MockUps
-Los mockups ya quedaron validados por el equipo y los stakeholders, por lo que este punto del proyecto se considera cumplido.
-(POR SUBIR)
+- [MockUps](Mockups)
 
 
 ## Herramientas que se utilizarán
