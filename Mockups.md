@@ -8,11 +8,17 @@ Esta página reúne los prototipos visuales de la plataforma web de la reposter�
 
 El mockup principal refleja la vista inicial de la tienda, donde el cliente puede observar los productos destacados disponibles, sus precios, colores y el botón de agregar al carrito.
 
+<img width="1280" height="800" alt="1" src="https://github.com/user-attachments/assets/53a79a5b-8d46-412e-8b6b-7879abd79e0a" />
+
+
 ### Características principales
 - Encabezado con nombre de la marca y menú de navegación.
 - Banner visual con el nombre de la colección o categoría principal.
 - Tarjetas de productos con imagen, nombre, precio y opciones de color.
 - Botón de acción para agregar productos al carrito.
+
+<img width="1280" height="800" alt="2" src="https://github.com/user-attachments/assets/bf9725ae-65dd-4bc4-aaa9-557f1af6247f" />
+
 
 ### Resultado esperado
 Que el usuario pueda recorrer rápidamente el catálogo y decidir qué producto desea comprar sin necesidad de salir de la página principal.
@@ -20,6 +26,9 @@ Que el usuario pueda recorrer rápidamente el catálogo y decidir qué producto 
 ## 2. Vista de carrito
 
 En esta vista se representa el proceso de compra, donde el cliente puede revisar los productos seleccionados y ver el total acumulado antes de confirmar la compra.
+
+<img width="1280" height="800" alt="3" src="https://github.com/user-attachments/assets/6142944f-d0c2-4697-9f00-5bc417d27555" />
+
 
 ### Características principales
 - Panel lateral o sección dedicada a la cuenta del cliente.
@@ -33,6 +42,9 @@ Permitir al cliente confirmar los productos antes de avanzar al proceso de pago 
 ## 3. Confirmación final
 
 El mockup final corresponde a la pantalla de agradecimiento o cierre de compra, donde se confirma la operación con un mensaje visual y una presentación elegante del negocio.
+
+<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/027060d3-76d0-49af-a786-b8bf71bbfd4f" />
+
 
 ### Características principales
 - Logo o marca de la repostería centrada.
