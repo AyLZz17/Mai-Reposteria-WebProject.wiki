@@ -4,8 +4,8 @@ Plataforma web para repostería en Ibagué.
 
 ## Equipo
 
-- Laura Ramirez — 222024202006
-- Juan Valencia — 0000000000
+- Laura Ramirez — 2220242006
+- Juan Valencia — 2220242041
 - Daniel Ayala — 2220251089
 
 ## Enlaces
