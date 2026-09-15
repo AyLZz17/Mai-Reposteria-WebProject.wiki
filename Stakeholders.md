@@ -23,6 +23,6 @@ La documentación del proyecto ya cuenta con una base sólida de requerimientos 
 ## Participación del equipo
 Los integrantes del proyecto quedaron así:
 
-- Laura Ramirez — 222024202006
-- Juan Valencia — 0000000000
+- Laura Ramirez — 2220242006
+- Juan Valencia — 2220242041
 - Daniel Ayala — 2220251089
