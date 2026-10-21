@@ -1,52 +1,50 @@
-# APP Plataforma Web para Repostería
+# Plan de Gestión de Riesgos de Software — Mai Repostería
 
-## Contexto
-Este proyecto busca digitalizar la operación de una repostería en Ibagué, reemplazando el manejo manual por redes sociales y WhatsApp por una plataforma web ordenada, moderna y funcional. La solución está orientada tanto a clientes como a la administradora del negocio.
+Bienvenido a la documentación oficial del **Plan de Gestión de Riesgos de Software** para la plataforma web y comercial de **Mai Repostería**.
 
-La aplicación permitirá mostrar el menú, gestionar pedidos personalizados, facilitar pagos, ofrecer recomendaciones y dejar reseñas. Además, se contempla una administración centralizada para actualizar productos, promociones y estados de pedido.
+Este compendio establece las directrices, metodologías, evaluaciones y planes de contingencia orientados a mitigar fallos funcionales, vulnerabilidades de ciberseguridad, indisponibilidad en la infraestructura de contenedores y discrepancias en transacciones de pedidos y pagos dentro de la plataforma.
 
-## Grupo de trabajo
+---
 
-| Nombre | Código | Rol principal |
-| --- | --- | --- |
-| Laura Ramirez | 2220242006 | Documentación, coordinación del proyecto y desarrollo frontend |
-| Juan Valencia | 2220242041 | Análisis base de datos y soporte en desarrollo backend |
-| Daniel Ayala | 2220251089 | Arquitectura, documentación técnica y desarrollo backend |
+## 📚 Índice de Contenidos
 
-## Listado HU
-- [Historias de Usuario](Historias-de-Usuario)
+1. [Introducción y Alcance](Introduccion-y-Alcance)  
+   Propósito del plan, objetivos del sistema y alcance sobre el frontend (Next.js), microservicios, bases de datos y orquestación con Docker.
 
-## Diagramas
-- [Diagrama de clases](Diagramas)
-- [Diagrama ER](Diagramas)
-- [Diagrama de secuencia](Diagramas)
-- [User flow cliente](Diagramas)
-- [User flow administradora](Diagramas)
+2. [Identificación de Riesgos](Identificacion-de-Riesgos)  
+   Técnicas de levantamiento, categorización (técnica, operativa, seguridad, infraestructura) y desglose de eventos de riesgo potenciales.
 
-## MockUps
-Los mockups ya quedaron validados por el equipo y los stakeholders, por lo que este punto del proyecto se considera cumplido.
+3. [Análisis de Riesgos](Analisis-de-Riesgos)  
+   Criterios de evaluación cualitativa y cuantitativa, escalas de Probabilidad (1-5) e Impacto (1-5), y cálculo del nivel de severidad.
 
-- [Ver mockups](Mockups)
+4. [Matriz de Riesgos](Matriz-de-Riesgos)  
+   Mapa térmico 5x5 de riesgos clasificados en niveles Bajo, Medio, Alto y Crítico, con su distribución visual.
 
-## Herramientas que se utilizarán
-- [Herramientas](Herramientas)
+5. [Plan de Respuesta](Plan-de-Respuesta)  
+   Estrategias de mitigación, contingencia, evasión y transferencia para cada riesgo identificado en el ciclo de vida del software.
 
-## Actas de reunión
-- ACTA 1: 
-[Acta_01_Que_buscaba_la_cliente.pdf](https://github.com/user-attachments/files/32216160/Acta_01_Que_buscaba_la_cliente.pdf)
+6. [Registro de Riesgos](Registro-de-Riesgos)  
+   Tabla maestra con el inventario completo de riesgos (código, categoría, causas, consecuencias, evaluación inherente/residual y responsable).
 
-- ACTA 2
-[Acta_02_Diseno_mockup.pdf](https://github.com/user-attachments/files/32216159/Acta_02_Diseno_mockup.pdf)
+7. [Monitoreo y Control](Monitoreo-y-Control)  
+   Métricas e indicadores clave (KRI), cadencia de revisiones, auditorías periódicas y procedimientos ante incidentes.
 
-- ACTA 3
-[Acta_03_Herramientas_y_tecnologias.pdf](https://github.com/user-attachments/files/32216165/Acta_03_Herramientas_y_tecnologias.pdf)
+8. [Roles y Responsabilidades](Roles-y-Responsabilidades)  
+   Estructura organizacional, matriz RACI y funciones específicas del equipo de ingeniería, producto y seguridad.
 
-- ACTA 4
-[Acta_04_Base_de_datos_hibrida.pdf](https://github.com/user-attachments/files/32216167/Acta_04_Base_de_datos_hibrida.pdf)
+9. [Glosario](Glosario)  
+   Definición de términos técnicos, conceptos de ingeniería de software, seguridad de la información y términos de negocio aplicables a la repostería.
 
-- ACTA 5
-[Acta_05_Documentacion_diagramas_y_artefactos.pdf](https://github.com/user-attachments/files/32216170/Acta_05_Documentacion_diagramas_y_artefactos.pdf)
+---
 
+## 🎯 Contexto Operativo de Mai Repostería
 
-## Objetivo del proyecto
-Digitalizar la gestión de pedidos, catálogo, pagos y reseñas para mejorar la operación del negocio y ofrecer una experiencia más profesional a los clientes.
+La plataforma de **Mai Repostería** permite a los clientes explorar catálogos de repostería artesanal, personalizar pedidos, gestionar carritos de compras persistentes y tramitar pasarelas de pago de forma segura. 
+
+La arquitectura técnica se compone de:
+- **Frontend:** Aplicación web moderna en Next.js / React alojada en contenedor Docker.
+- **API Gateway:** Enrutamiento centralizado con Spring Cloud Gateway, control de tasa (rate limiting con Redis) y validación perimetral de JWT.
+- **Servicio de Usuarios (`users-service`):** Gestión de autenticación, autorización, perfiles y datos personales sobre PostgreSQL.
+- **Servicio de Catálogo (`catalogo-service`):** Administración de productos, categorías, inventario y recetas sobre PostgreSQL y caché en Redis.
+- **Servicio de Carrito y Pedidos (`cart-service`):** Gestión de carritos activos, transacciones de pedidos y sincronización sobre MongoDB y Redis.
+- **Infraestructura:** Orquestación integral de servicios y bases de datos con Docker y Docker Compose.
