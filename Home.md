@@ -38,14 +38,3 @@ Los mockups ya quedaron validados por el equipo y los stakeholders, por lo que e
 
 ## Objetivo del proyecto
 Digitalizar la gestión de pedidos, catálogo, pagos y reseñas para mejorar la operación del negocio y ofrecer una experiencia más profesional a los clientes.
-
-## Proyecto
-Plataforma web para repostería en Ibagué.
-
-## Equipo
-Laura Ramirez — 2220242006
-Juan Valencia — 2220242041
-Daniel Ayala — 2220251089
-
-## Enlaces
-[Repositorio principal](https://github.com/AyLZz17/Mai-Reposteria-WebProject)
