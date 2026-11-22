@@ -2,6 +2,8 @@
 
 El **Monitoreo y Control de Riesgos** es la disciplina continua que permite supervisar la efectividad de las medidas de respuesta, vigilar los disparadores de riesgo y detectar nuevas amenazas que surjan durante la evolución del software de **Mai Repostería**.
 
+Los indicadores y umbrales de esta página son una propuesta de gestión; no están conectados a un sistema de alertas ni se miden automáticamente en la implementación actual. Los indicadores de pagos se reservan para una futura integración de cobro. El catálogo valida el stock al crear el pedido, pero la aplicación no descuenta inventario ni implementa reserva de unidades.
+
 ---
 
 ## 1. Indicadores Clave de Riesgo (KRI - Key Risk Indicators)

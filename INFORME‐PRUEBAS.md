@@ -3,6 +3,8 @@
 **Fecha:** 22 de noviembre de 2026  
 **Alcance:** FrontEnd, API Gateway, users-service, catalog-service, cart-service y stack Docker Compose.
 
+> Este informe es una captura de una ejecución de QA aislada, no un indicador permanente del estado actual. En el checkout del repositorio revisado no están presentes `docker-compose.qa.yml` ni los scripts `qa/` enumerados más abajo; por ello, el entorno, la UAT pendiente y los resultados atribuidos a esos scripts no se pueden reproducir desde ese checkout y no se volvieron a ejecutar en esta revisión.
+
 ## Resumen ejecutivo
 
 Las suites disponibles de carrito, catálogo, users-service y Gateway pasaron. El flujo integrado por API y el recorrido de compra con Chromium también pasaron en un stack QA aislado. La prueba de recuperación respondió 503 durante la caída y volvió a 200 al recuperar catálogo, conservando los datos de prueba.
@@ -81,7 +83,9 @@ Checklist para aceptar o reportar hallazgos:
 
 El botón de WhatsApp prepara un mensaje externo: no es necesario enviarlo para esta prueba. Anota por cada paso **aceptado/rechazado**, dispositivo/navegador y comentario. La UAT se marcará completa cuando llegue esa respuesta humana.
 
-## Archivos de prueba
+## Artefactos citados en la ejecución registrada
+
+Las rutas y el comando siguientes corresponden al entorno temporal de esa ejecución; no están disponibles en el checkout actual de `main`.
 
 - `docker-compose.qa.yml`: overlay para puertos, contenedores y volúmenes separados.
 - `qa/Caddyfile`: proxy HTTP QA para frontend y API.

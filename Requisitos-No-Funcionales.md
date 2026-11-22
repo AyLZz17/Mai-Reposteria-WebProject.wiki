@@ -36,4 +36,6 @@ Definir atributos de calidad y restricciones que deben cumplirse en la solución
 - Portabilidad
 
 ## Observación
-Estos requisitos se usaron como base para orientar el diseño funcional y técnico del proyecto, así como para validar que la propuesta cumpla con expectativas de negocio y calidad.
+Estos requisitos se usaron como objetivos de diseño y no todos están implementados ni medidos. En la versión actual, Caddy ofrece HTTPS para el dominio configurado (el desarrollo local usa HTTP), las operaciones administrativas se protegen por roles y el catálogo se puede mantener desde el panel.
+
+La aplicación no integra pagos en línea; por tanto, el tiempo de respuesta de pagos no aplica a esta versión. El backend ofrece un endpoint de login con Google, pero el frontend actual no presenta ese flujo. No se han medido objetivos de disponibilidad ni pruebas de carga sostenida; no deben interpretarse como resultados verificados.

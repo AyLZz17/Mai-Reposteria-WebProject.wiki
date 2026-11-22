@@ -15,13 +15,13 @@ Bienvenido a la documentación del **Plan de Gestión de Riesgos de Software** p
 
 ## Contexto operativo
 
-La plataforma permite explorar el catálogo de repostería artesanal, personalizar pedidos, usar carritos persistentes y procesar pagos. La arquitectura descrita en este plan comprende:
+La plataforma permite explorar el catálogo, mantener carritos asociados a una cuenta, registrar pedidos para confirmación por WhatsApp y consultar su seguimiento. No procesa pagos ni envía automáticamente los pedidos a cocina. La arquitectura actual comprende:
 
-- **Frontend:** Next.js / React en contenedor Docker.
-- **API Gateway:** Spring Cloud Gateway, rate limiting con Redis y validación perimetral de JWT.
-- **Servicio de usuarios (`users-service`):** autenticación, autorización, perfiles y datos personales en PostgreSQL.
-- **Servicio de catálogo (`catalogo-service`):** productos, categorías, inventario y recetas en PostgreSQL con caché Redis.
-- **Servicio de carrito y pedidos (`cart-service`):** carritos y pedidos mediante MongoDB y Redis.
-- **Infraestructura:** Docker y Docker Compose para orquestación de servicios y bases de datos.
+- **Frontend:** Next.js 16 / React 19 en contenedor Docker.
+- **API Gateway:** Spring Cloud Gateway / WebFlux, CORS, rate limiting con Redis, circuit breaker y validación JWT.
+- **Users Service:** Java / Spring Boot; cuentas, roles y auditoría en PostgreSQL.
+- **Catalog Service:** Node.js / Express; productos, categorías, portada y reseñas en PostgreSQL, con caché Redis.
+- **Cart Service:** Node.js / Express; carritos y pedidos en MongoDB, con caché Redis.
+- **Infraestructura:** Docker Compose y Caddy para proxy inverso y HTTPS.
 
-Consulta las páginas enlazadas para ver el detalle de cada parte del plan. Esta sección se añade como documentación nueva; las páginas preexistentes de la wiki permanecen sin cambios.
+Consulta las páginas enlazadas para ver el detalle de cada parte del plan. Los análisis y registros conservan escenarios prospectivos de la propuesta original, como pagos en línea y notificaciones automáticas. Esos componentes no están implementados; sus puntuaciones y acciones no deben interpretarse como métricas o controles activos sin una reevaluación.

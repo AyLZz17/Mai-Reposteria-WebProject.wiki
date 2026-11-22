@@ -1,110 +1,109 @@
-# Listado HU
+# Historias de Usuario
 
-## Visión
-Las historias de usuario describen las necesidades del cliente y de la administradora para orientar el desarrollo del sistema. Cada una está redactada con su rol, el objetivo y el beneficio esperado.
+Estas historias describen los flujos disponibles en la versión implementada de la tienda.
 
-## HU-01 – Ver el menú
-Como cliente, quiero ver el menú organizado por categorías, para conocer qué productos están disponibles.
-
-### Criterios de aceptación
-- Se visualizan productos con nombre, imagen, descripción y precio.
-- Los productos se agrupan por categoría.
-- Los productos no disponibles se indican claramente.
-
-## HU-02 – Ver el producto destacado
-Como cliente, quiero ver el producto en tendencia del mes, para conocer las recomendaciones del negocio.
+## HU-01 – Explorar el catálogo
+Como cliente, quiero consultar y buscar productos por categoría y texto, para encontrar lo que deseo comprar.
 
 ### Criterios de aceptación
-- Hay una sección visible con el producto destacado.
-- La administradora puede cambiar el producto destacado.
-- El producto mostrado pertenece al catálogo actual.
+- Se muestran productos activos con nombre, imagen y precio.
+- Se puede filtrar el catálogo por categoría y buscar por texto.
+- El cliente puede abrir la tienda desde la portada.
 
-## HU-03 – Iniciar sesión con Google
-Como usuario, quiero iniciar sesión con mi cuenta de Google, para entrar rápido sin crear ni recordar otra contraseña.
-
-### Criterios de aceptación
-- Existe un botón para autenticarse con Google.
-- El sistema crea el perfil del usuario si es la primera vez.
-- La sesión queda activa durante el uso de la aplicación.
-
-## HU-04 – Agregar productos al carrito
-Como cliente, quiero agregar productos al carrito, para armar mi pedido antes de comprar.
+## HU-02 – Consultar la portada
+Como cliente, quiero ver los productos destacados y la información principal del negocio, para descubrir la oferta de la tienda.
 
 ### Criterios de aceptación
-- Se pueden agregar, quitar y cambiar cantidades.
-- El subtotal se actualiza automáticamente.
-- El carrito permanece activo durante la sesión.
+- La portada obtiene sus productos y contenido desde la configuración del catálogo.
+- Administración puede actualizar el contenido y los productos que aparecen en la portada.
 
-## HU-05 – Personalizar el pedido
-Como cliente, quiero escribir comentarios o instrucciones especiales, para personalizar mi pedido.
-
-### Criterios de aceptación
-- Se incluye un campo de comentarios visible durante el checkout.
-- El comentario se guarda con el pedido.
-- El campo es opcional.
-
-## HU-06 – Elegir entrega o retiro
-Como cliente, quiero elegir domicilio o recoger el pedido en el punto de venta, para decidir la forma de entrega.
+## HU-03 – Crear una cuenta e iniciar sesión
+Como cliente, quiero registrarme e iniciar sesión, para usar un carrito asociado a mi cuenta y consultar mis pedidos.
 
 ### Criterios de aceptación
-- Existe una selección entre domicilio y recogida.
-- Si se elige domicilio, se calcula el costo automáticamente.
-- El total final se muestra antes de confirmar la compra.
+- El frontend permite registro e inicio de sesión con correo y contraseña.
+- La API emite tokens de acceso y protege las operaciones de cuenta.
+- Users Service también expone login con ID token de Google, pero el frontend actual no presenta ese flujo.
 
-## HU-07 – Pagar el pedido
-Como cliente, quiero pagar con diferentes opciones, para usar el método que me convenga.
-
-### Criterios de aceptación
-- El checkout muestra Google Pay, PSE, tarjeta y contra entrega.
-- El pedido cambia de estado según el tipo de pago.
-- Los datos de la tarjeta no se almacenan en la base de datos propia.
-
-## HU-08 – Guardar historial y recomendaciones
-Como cliente registrado, quiero que el sistema guarde mi historial de pedidos y me recomiende productos según lo que suelo pedir, para encontrar más fácil lo que me gusta.
+## HU-04 – Administrar el carrito
+Como cliente autenticado, quiero agregar, cambiar y quitar productos, para preparar mi pedido.
 
 ### Criterios de aceptación
-- Cada pedido queda asociado al usuario.
-- El sistema identifica patrones de compra.
-- Las recomendaciones aparecen en el menú o en la pantalla principal.
+- Puedo agregar productos y modificar o eliminar sus cantidades.
+- El carrito y sus totales persisten en el backend y pertenecen a la cuenta autenticada.
 
-## HU-09 – Dejar reseña del pedido
-Como cliente, quiero dejar una reseña de mi pedido una vez lo haya recibido, para contar cómo me pareció ese producto o pedido en particular.
-
-### Criterios de aceptación
-- La reseña solo está disponible para pedidos entregados.
-- La reseña incluye calificación y comentario opcional.
-- La reseña queda asociada al pedido y al cliente.
-
-## HU-10 – Dejar reseña general del negocio
-Como cliente, quiero dejar una reseña general sobre el negocio, sin que tenga que estar ligada a un pedido en específico, para dar mi opinión del emprendimiento en general.
+## HU-05 – Indicar datos de entrega
+Como cliente, quiero indicar mis datos de contacto, modalidad de entrega e instrucciones, para que la tienda pueda gestionar mi pedido.
 
 ### Criterios de aceptación
-- Hay una sección pública de reseñas generales.
-- Solo pueden publicar reseñas usuarios autenticados con compras previas.
-- Se visualiza un promedio de calificación.
+- El checkout solicita nombre, teléfono y modalidad de entrega o recogida.
+- Para domicilio solicita dirección; permite agregar barrio e instrucciones.
+- El cliente debe aceptar el uso de sus datos para gestionar el pedido.
 
-## HU-11 – Administrar el menú
-Como administradora, quiero poder agregar, editar o desactivar productos del menú, para mantenerlo actualizado sin depender de que alguien más lo haga por mí.
-
-### Criterios de aceptación
-- La administradora puede crear, editar o desactivar productos.
-- Los cambios se reflejan inmediatamente en el menú público.
-- Las categorías y precios se actualizan sin tocar el código.
-
-## HU-12 – Administrar el producto destacado
-Como administradora, quiero elegir y cambiar el producto destacado del mes, para promocionar lo que más me convenga según la temporada o lo que se esté vendiendo más.
+## HU-06 – Consultar el costo y total del pedido
+Como cliente, quiero conocer el domicilio y el total antes de registrar el pedido, para confirmar los datos de compra.
 
 ### Criterios de aceptación
-- Solo puede haber un producto destacado activo a la vez.
-- El producto elegido debe estar disponible en el catálogo.
-- El cambio se refleja inmediatamente en la página principal.
+- El domicilio se calcula con la tarifa configurada y es cero para recogida.
+- El backend valida disponibilidad, cantidad y precio actuales del catálogo al registrar el pedido.
 
-## HU-13 – Administrar los pedidos
-Como administradora, quiero ver los pedidos que van llegando y poder cambiar su estado, para hacerles seguimiento desde que se hacen hasta que se entregan.
+## HU-07 – Registrar el pedido y solicitar confirmación
+Como cliente, quiero registrar mi pedido y enviarlo a la tienda por WhatsApp, para coordinar su confirmación.
 
 ### Criterios de aceptación
-- Se visualiza un listado de pedidos con cliente, productos y comentarios.
-- Se puede cambiar el estado del pedido.
-- Cada cambio queda registrado con fecha.
+- El pedido se guarda con un ticket `MAI-...` y estado `PENDING_CONFIRMATION`.
+- La aplicación prepara un mensaje de WhatsApp con el ticket y la información del pedido.
+- El cliente revisa y envía el mensaje desde WhatsApp; la aplicación no lo envía automáticamente ni procesa pagos.
 
+## HU-08 – Consultar mis pedidos
+Como cliente autenticado, quiero consultar mis pedidos recientes y su estado, para hacer seguimiento.
 
+### Criterios de aceptación
+- `/pedido` muestra hasta 50 pedidos de la cuenta autenticada.
+- Se puede consultar un ticket directamente sin mostrar el nombre, teléfono ni dirección del cliente.
+- La información de seguimiento se actualiza periódicamente.
+
+## HU-09 – Escribir una reseña de producto
+Como cliente autenticado, quiero calificar y comentar un producto, para compartir mi opinión.
+
+### Criterios de aceptación
+- La reseña tiene calificación de 1 a 5 estrellas, título y comentario.
+- Cada cuenta puede tener una reseña por producto; al editarla vuelve a moderación.
+- Solo reseñas aprobadas se muestran públicamente y afectan el promedio.
+
+## HU-10 – Moderar reseñas
+Como administradora, quiero aprobar o rechazar reseñas de productos, para controlar lo que se publica en la tienda.
+
+### Criterios de aceptación
+- El panel permite revisar reseñas por estado y aprobarlas o rechazarlas.
+- Las decisiones de moderación quedan registradas en auditoría.
+
+## HU-11 – Administrar productos y categorías
+Como administradora, quiero crear, editar, desactivar y eliminar productos y categorías, para mantener el catálogo actualizado.
+
+### Criterios de aceptación
+- El panel permite gestionar productos y categorías.
+- Se puede desactivar un producto o eliminarlo permanentemente con confirmación.
+- Los cambios se reflejan en el catálogo público.
+
+## HU-12 – Administrar la portada
+Como administradora, quiero editar el contenido visual y los productos de la portada, para mantener actualizada la presentación de la tienda.
+
+### Criterios de aceptación
+- El panel permite editar textos, imágenes y enlaces de la portada.
+- Los cambios persisten en el catálogo y se muestran en la página principal.
+
+## HU-13 – Administrar pedidos
+Como administradora, quiero consultar y actualizar pedidos, para coordinar su preparación y entrega.
+
+### Criterios de aceptación
+- Puedo buscar un pedido por su ticket y revisar sus datos de gestión.
+- Puedo confirmar un pedido pendiente y actualizar su estado y fecha estimada.
+- Los cambios administrativos se registran en auditoría.
+
+## HU-14 – Administrar roles y consultar auditoría
+Como SUPER_ADMIN, quiero gestionar los roles de administración y consultar las acciones administrativas, para controlar los accesos privilegiados.
+
+### Criterios de aceptación
+- SUPER_ADMIN puede asignar o quitar el rol ADMIN a una cuenta por correo.
+- Solo SUPER_ADMIN puede consultar el registro de auditoría administrativa.

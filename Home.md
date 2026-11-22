@@ -1,8 +1,10 @@
 # APP Plataforma Web para Repostería
 
 ## Contexto
-Este proyecto busca digitalizar la operación de una repostería en Ibagué, reemplazando el manejo manual por redes sociales y WhatsApp por una plataforma web ordenada, moderna y funcional. La solución está orientada tanto a clientes como a la administradora del negocio.
-La aplicación permitirá mostrar el menú, gestionar pedidos personalizados, facilitar pagos, ofrecer recomendaciones y dejar reseñas. Además, se contempla una administración centralizada para actualizar productos, promociones y estados de pedido.
+Este proyecto digitaliza parte de la operación de Mai Repostería mediante una tienda web para clientes y un panel de administración.
+La versión implementada permite consultar y buscar el catálogo, mantener un carrito asociado a la cuenta, registrar pedidos para confirmación por WhatsApp, consultar su seguimiento y publicar reseñas de productos sujetas a moderación. La administración gestiona catálogo, portada, pedidos, reseñas, roles y auditoría.
+
+El sitio no procesa pagos ni ofrece recomendaciones automáticas. El pago se acuerda fuera de la aplicación; al registrar el pedido, el cliente revisa y envía el mensaje preparado en WhatsApp.
 
 ## Grupo de trabajo
 | Nombre | Código | Rol principal |
@@ -37,4 +39,4 @@ Los mockups ya quedaron validados por el equipo y los stakeholders, por lo que e
 - [ACTA 5 Acta_05_Documentacion_diagramas_y_artefactos.pdf](https://github.com/user-attachments/files/32216170/Acta_05_Documentacion_diagramas_y_artefactos.pdf)
 
 ## Objetivo del proyecto
-Digitalizar la gestión de pedidos, catálogo, pagos y reseñas para mejorar la operación del negocio y ofrecer una experiencia más profesional a los clientes.
+Digitalizar el catálogo, registro y seguimiento de pedidos, reseñas de productos y tareas administrativas, manteniendo la coordinación de confirmación y pago fuera de la plataforma.

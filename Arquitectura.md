@@ -1,67 +1,40 @@
 # Arquitectura
 
 ## Visión general
-La plataforma está diseñada como una solución web para repostería con una experiencia centrada en el cliente y un panel administrativo para la emprendedora. La arquitectura propuesta se organiza en microservicios para separar responsabilidades y facilitar futura evolución del sistema.
 
-## Principios arquitectónicos
-- Separación por dominios funcionales
-- Comunicación entre servicios mediante APIs y eventos ligeros
-- Frontend centrado en la experiencia de compra
-- Seguridad con autenticación OAuth y validación con JWT
-- Escalabilidad gradual para futuros módulos
+La implementación actual es una tienda web compuesta por un frontend y tres microservicios de negocio, con una API Gateway y Caddy como proxy inverso. Docker Compose conecta los servicios a sus almacenes privados; el navegador no accede directamente a las bases de datos.
 
-## Microservicios propuestos
+## Componentes implementados
 
-### 1. Servicio de autenticación y usuarios
-Responsable de:
-- inicio de sesión con Google
-- registro y perfil de usuario
-- gestión básica de clientes y administradora
+| Componente | Tecnología | Responsabilidad y datos |
+|---|---|---|
+| Frontend | Next.js 16, React 19, TypeScript | Tienda, cuenta, carrito, pedidos, reseñas y panel de administración |
+| Proxy inverso | Caddy 2.10 | Sirve la web, dirige `/api/*` a la Gateway y configura HTTPS/ACME para el dominio |
+| API Gateway | Java 21, Spring Cloud Gateway / WebFlux | Enruta `/api/v1`, configura CORS, límites de solicitudes, circuit breakers, reintento GET y validación JWT |
+| Users Service | Java 21, Spring Boot | Registro, login, tokens JWT, roles y auditoría; PostgreSQL `mai_users_service` |
+| Catalog Service | Node.js, Express | Productos, categorías, portada y reseñas; PostgreSQL `mai_catalog_service` |
+| Cart Service | Node.js, Express | Carritos y pedidos; MongoDB `mai_reposteria` |
+| Caché y límites | Redis | Rate limiting de la Gateway y caché de catálogo/carrito |
 
-### 2. Servicio de catálogo y recomendaciones
-Responsable de:
-- productos del menú
-- categorías
-- producto destacado
-- recomendaciones por historial
+El backend verifica tokens de acceso firmados con HS256. Users Service también expone un endpoint de login con token de Google; la interfaz frontend actual ofrece registro e inicio de sesión con correo y contraseña. Los cambios administrativos requieren rol `ADMIN` o `SUPER_ADMIN`.
 
-### 3. Servicio de pedidos
-Responsable de:
-- carrito
-- items del carrito
-- pedidos
-- detalles de pedido
-- estados de pedido
+## Flujo de pedido implementado
 
-### 4. Servicio de pagos
-Responsable de:
-- procesamiento de pagos
-- métodos de pago
-- estados del pago
+1. El cliente agrega productos al carrito de su cuenta.
+2. Al registrar el pedido, Cart Service vuelve a consultar el catálogo para validar estado, stock y precio, y guarda el ticket, los datos de entrega y una copia de los precios en MongoDB.
+3. El pedido queda en `PENDING_CONFIRMATION`. La aplicación prepara un mensaje con el ticket y los datos del pedido; el cliente debe revisarlo y enviarlo desde WhatsApp.
+4. Administración confirma el pedido y actualiza manualmente su estado y fecha estimada. El cliente puede consultar el seguimiento sin exponer sus datos personales.
 
-### 5. Servicio de reseñas
-Responsable de:
-- reseñas de pedidos
-- reseñas generales
-- promedio de calificación
+La aplicación no integra una pasarela de pago, chat en tiempo real ni recomendaciones automáticas. La validación de stock al crear el pedido no descuenta inventario.
 
-## Stack tecnológico sugerido
-- Frontend: Next.js
-- Backend: FastAPI y Spring Boot
-- Base de datos: PostgreSQL + MongoDB, o MongoDB único
-- Autenticación: Google OAuth 2.0 + JWT
-- Infraestructura: despliegue modular y adaptable a nube
+## Persistencia y despliegue
 
-## Consideraciones clave
-- Se prioriza la experiencia móvil
-- Los pagos no deben almacenar datos sensibles en la base de datos propia
-- La administradora debe poder actualizar catálogo y pedidos sin depender de desarrollo continuo
-- La separación por servicios permite mantener un sistema más ordenado, mantenible y escalable
+- Users Service y Catalog Service tienen instancias PostgreSQL separadas.
+- Cart Service guarda carritos y pedidos en MongoDB.
+- Redis se usa para limitar solicitudes y para cachés; los servicios de catálogo y carrito pueden recurrir a su almacén principal si Redis no está disponible.
+- Docker Compose define los servicios, las redes internas y los volúmenes persistentes. Caddy es el único componente que publica los puertos web 80 y 443.
 
-## Diagramas relacionados
-- [Diagrama de clases](../Documentación/diagrama_clases.svg)
-- [Diagrama ER](../Documentación/diagrama_ER.svg)
-- [Diagrama de secuencia](../Documentación/diagrama_secuencia.svg)
+## Diagrama de arquitectura
 
-## Resultado esperado
-La arquitectura propuesta ayuda a que el sistema se comporte como una solución modular, donde cada dominio tiene una responsabilidad clara y puede crecer de forma independiente.
+- [Vista textual y flujos](https://github.com/AyLZz17/Mai-Reposteria-WebProject/blob/main/docs/arquitectura-software.md)
+- [Archivo editable de diagrams.net](https://github.com/AyLZz17/Mai-Reposteria-WebProject/blob/main/docs/arquitectura-software-MAI.drawio)
